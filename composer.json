@@ -1,0 +1,42 @@
+{
+    "name": "scabo/coleo-request-handler",
+    "version": "0.0.1",
+    "authors": [
+        {
+            "name": "Sergey Shevyakov",
+            "email": "scabo.dev@gmail.com"
+        }
+    ],
+    "description": "Handling HTTP requests",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Coleo\\RequestHandle\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "ColeoTest\\RequestHandle\\": "tests/"
+        }
+    },
+    "require": {
+        "php": ">=8.4",
+        "guzzlehttp/guzzle": "^7.10",
+        "psr/container": "^2.0",
+        "psr/http-message": "^2.0",
+        "psr/http-server-handler": "^1.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^12.2",
+        "phpstan/phpstan": "^2.1",
+        "squizlabs/php_codesniffer": "*"
+    },
+    "scripts": {
+        "test": "vendor/bin/phpunit  --display-warnings",
+        "inspect": "vendor/bin/phpstan analyse",
+        "style_check": "vendor/bin/phpcs",
+        "style_fix": "vendor/bin/phpcbf",
+        "doc": "php phpDocumentor.phar"
+    }
+}
