@@ -1,6 +1,6 @@
 <?php 
 
-namespace QuizzCore\RequestHandler;
+namespace Coleo\RequestHandler;
 
 use Psr\Container\ContainerInterface;
 

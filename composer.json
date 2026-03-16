@@ -12,12 +12,12 @@
     "license": "MIT",
     "autoload": {
         "psr-4": {
-            "Coleo\\RequestHandle\\": "src/"
+            "Coleo\\RequestHandler\\": "src/"
         }
     },
     "autoload-dev": {
         "psr-4": {
-            "ColeoTest\\RequestHandle\\": "tests/"
+            "ColeoTest\\RequestHandler\\": "tests/"
         }
     },
     "require": {

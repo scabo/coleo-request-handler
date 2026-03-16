@@ -1,6 +1,6 @@
 <?php 
 
-namespace QuizzCore\RequestHandler;
+namespace Coleo\RequestHandler;
 
 use GuzzleHttp\Psr7\Response;
 use Psr\Container\ContainerInterface;
