@@ -1,4 +1,6 @@
-<?php 
+<?php
+
+declare(strict_types=1);
 
 namespace Coleo\RequestHandler;
 
@@ -11,7 +13,8 @@ use Psr\Http\Server\RequestHandlerInterface;
 abstract class AbstractRequestHandler implements RequestHandlerInterface
 {
     public function __construct(private ContainerInterface $co)
-    {}
+    {
+    }
 
     public function get(string $id)
     {
@@ -24,5 +27,5 @@ abstract class AbstractRequestHandler implements RequestHandlerInterface
         return new Response($code, [], $body);
     }
 
-    public abstract function handle(ServerRequestInterface $request): ResponseInterface;
+    abstract public function handle(ServerRequestInterface $request): ResponseInterface;
 }
